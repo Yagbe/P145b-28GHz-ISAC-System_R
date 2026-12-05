@@ -1,8 +1,6 @@
-> **Final release snapshot — December 2026.** This package is derived from the [original development repository](https://github.com/Yagbe/p145b-28Ghz-ISAC-System) at [commit 88ecc596](https://github.com/Yagbe/p145b-28Ghz-ISAC-System/commit/88ecc5965d901c70653541c5764692bd71bf54dd). The original repository is private and retains its development history for authorized academic review. Release packaging and documentation are AI-assisted; commit attribution does not establish individual engineering contributions.
->
+
 > **Project team:** Ghalib Kayal, Miguel Trinidad, Adam Manuel.
->
-> **Release status:** Partial until the source files and binary artifacts have been transferred and verified. Original build artifacts remain in the development repository.
+
 
 # P145b — 28 GHz ISAC on two RFSoC 4x2 boards
 
