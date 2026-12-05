@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# Local capture / generated artifacts
+artifacts/*.npy
+artifacts/*.bin
+artifacts/*.mem
+!artifacts/.gitkeep
+
+# Vivado / Xilinx junk (keep tcl + sources; drop run trees)
+.Xil/
+*.jou
+*.log
+*.str
+*.pb
+*.wdb
+*.wcfg
+*.backup*
+vivado*.log
+vivado*.jou
+xsim.dir/
+*.sim/
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.gen/
+*.xpr.lock
+
+# Do not upload entire Vivado project trees (huge duplicates of bitstream/)
+vivado_rfsoc4x2/
+vivado_rfsoc4x2_rx/
+vivado_rfsoc4x2_rx_isac/
+vivado_rfsoc4x2_rx_isac_final/
+vivado_rfsoc4x2_rx_isac_soft/
+vivado_rfsoc4x2_rx_mf/
+vivado_rfsoc4x2_rx_sense/
+vivado_rfsoc4x2_rx_sense_fix/
+vivado_rfsoc4x2_rx_sense_lineup/
+vivado_rfsoc4x2_rx_sense_map/
+vivado_rfsoc4x2_rx_sense_stretch/
+vivado_rfsoc4x2_rx_isac_soft_clean/
+vivado_rfsoc4x2_rx_isac_rd/
+vivado_rfsoc4x2_rx_isac_rd_eq/
+vivado_rfsoc4x2_rx_isac_rd_fine/
+vivado_rfsoc4x2_rx_isac_video_rd/
+
+
+# Experimental builds kept locally only
+bitstream/p145b_wideband_iq_pl_mod_video_clean.*
+bitstream/p145b_wideband_iq_pl_mod_video_mts.*
+bitstream/p145b_wideband_iq_pl_mod_video_sync.*
+bitstream/p145b_wideband_iq_rx_isac_SOFT_CLEAN*
+
+# Scratch simulation output
+sim/out/
+notebooks/out_diagrams/
+
+# Large vendor / unused trees
+cruijff_evk-Release_20211123_1800/
+unused files/
+build_logs/
+logs/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Secrets
+.env
+.env.*
+credentials.json
+*secret*
+*_token*
